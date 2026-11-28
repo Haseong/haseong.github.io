@@ -1,0 +1,59 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<title>07 · mqa-gqa</title>
+<style>
+  html,body{margin:0;background:#0b0f17;overflow:hidden}
+  #stage{width:100vw;height:100vh;display:flex;align-items:center;justify-content:center}
+  svg{width:100%;height:100%;max-width:calc(100vh*16/9);display:block}
+  text{font-family:"Pretendard","Apple SD Gothic Neo","Inter",sans-serif}
+  .mono{font-family:"JetBrains Mono","Inter",ui-monospace,monospace;font-weight:600}
+</style>
+</head>
+<body>
+<div id="stage">
+<svg id="s" viewBox="0 0 1920 1080" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M40 0H0V40" fill="none" stroke="#151c2a" stroke-width="1"/>
+    </pattern>
+    <marker id="ah" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto">
+      <path d="M0 0L10 5L0 10z" fill="#e3e9f2"/>
+    </marker>
+    <marker id="ahc" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto">
+      <path d="M0 0L10 5L0 10z" fill="#4fd6e0"/>
+    </marker>
+    <marker id="ahr" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto">
+      <path d="M0 0L10 5L0 10z" fill="#ff5d5d"/>
+    </marker>
+    <pattern id="hatch" width="12" height="12" patternUnits="userSpaceOnUse" patternTransform="rotate(45)">
+      <rect width="12" height="12" fill="#8b9bb8" opacity="0.35"/><line x1="0" y1="0" x2="0" y2="12" stroke="#8b9bb8" stroke-width="5"/>
+    </pattern>
+    <filter id="glow" x="-50%" y="-50%" width="200%" height="200%">
+      <feGaussianBlur stdDeviation="8" result="b"/>
+      <feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+  </defs>
+  <rect width="1920" height="1080" fill="#0b0f17"/>
+  <rect width="1920" height="1080" fill="url(#grid)"/>
+  <g id="L-a0"></g>
+  <g id="L-a1"></g>
+  <g id="L-a2"></g>
+  <g id="L-b"></g>
+  <g id="L-meter"></g>
+  <g id="L-rail"></g>
+  <g id="L-top"></g>
+</svg>
+</div>
+<script src="../lib/gsap.min.js"></script>
+<script src="../lib/common.js"></script>
+<script src="07-mqa-gqa-b1.js"></script>
+<script src="07-mqa-gqa-b2.js"></script>
+<script src="07-mqa-gqa-tl1.js"></script>
+<script src="07-mqa-gqa-tl2.js"></script>
+<script src="07-mqa-gqa-tl3.js"></script>
+<script src="07-mqa-gqa-tl4.js"></script>
+<script src="../lib/player-ctl.js" onerror="setTimeout(()=>location.reload(),600)"></script>
+</body>
+</html>
