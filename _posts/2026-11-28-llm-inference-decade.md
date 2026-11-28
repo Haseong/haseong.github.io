@@ -7,6 +7,7 @@ categories: [Blog]
 tags: [LLM, 추론, 트랜스포머, KV캐시, HBM, 메모리, MLA, MoE, 예측디코딩, MTP, 선형어텐션, DeltaNet, 루프트랜스포머, 애니메이션]
 excerpt: "1733년 영국 랭커셔의 직조공 존 케이는 플라잉 셔틀이라는 장치로 특허를 받았습니다. 그때까지 베틀에서는 씨실을 감은 북을 한 손에서 다른 손으로 직접 넘겨야 했는데, 케이의 장치는 끈을 당기면…"
 banner_image: "/assets/images/posts/2026-11-28-llm-inference-decade.jpg"
+image: "/assets/images/posts/2026-11-28-llm-inference-decade.jpg"
 ---
 
 ![](/assets/images/posts/2026-11-28-llm-inference-decade.jpg)
