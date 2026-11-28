@@ -1,0 +1,67 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<title>00 · RNN</title>
+<style>
+  html,body{margin:0;background:#0b0f17;overflow:hidden}
+  #stage{width:100vw;height:100vh;display:flex;align-items:center;justify-content:center}
+  svg{width:100%;height:100%;max-width:calc(100vh*16/9);display:block}
+  .mono{font-family:"JetBrains Mono","Inter",ui-monospace,monospace;font-weight:600}
+  .g{fill:none;stroke:#e3e9f2;stroke-width:6;stroke-linecap:round;stroke-linejoin:round}
+</style>
+</head>
+<body>
+<div id="stage">
+<svg id="s" viewBox="0 0 1920 1080" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M40 0H0V40" fill="none" stroke="#151c2a" stroke-width="1"/>
+    </pattern>
+    <marker id="ah" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto">
+      <path d="M0 0L10 5L0 10z" fill="#e3e9f2"/>
+    </marker>
+    <marker id="ahr" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto">
+      <path d="M0 0L10 5L0 10z" fill="#ff5d5d"/>
+    </marker>
+    <filter id="glow" x="-50%" y="-50%" width="200%" height="200%">
+      <feGaussianBlur stdDeviation="8" result="b"/>
+      <feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+    <!-- 토큰 글리프 (100×100) -->
+    <symbol id="gl-cat" viewBox="0 0 100 100"><g class="g">
+      <path d="M26 44L30 14L46 32M54 32L70 14L74 44"/><circle cx="50" cy="58" r="28"/>
+      <circle cx="40" cy="54" r="2.5"/><circle cx="60" cy="54" r="2.5"/><path d="M44 68Q50 73 56 68"/></g></symbol>
+    <symbol id="gl-ball" viewBox="0 0 100 100"><g class="g">
+      <circle cx="50" cy="50" r="36"/><path d="M15 48Q50 28 85 48M50 14Q34 50 50 86"/></g></symbol>
+    <symbol id="gl-tree" viewBox="0 0 100 100"><g class="g">
+      <circle cx="50" cy="38" r="28"/><path d="M50 66V94M38 94H62"/></g></symbol>
+    <symbol id="gl-house" viewBox="0 0 100 100"><g class="g">
+      <path d="M12 50L50 16L88 50M24 41V88H76V41M43 88V66H57V88"/></g></symbol>
+    <symbol id="gl-sun" viewBox="0 0 100 100"><g class="g">
+      <circle cx="50" cy="50" r="18"/>
+      <path d="M50 8V20M50 80V92M8 50H20M80 50H92M20 20L28 28M72 72L80 80M80 20L72 28M28 72L20 80"/></g></symbol>
+    <symbol id="gl-star" viewBox="0 0 100 100"><g class="g">
+      <path d="M50 10L61 38L91 39L67 57L76 88L50 70L24 88L33 57L9 39L39 38Z"/></g></symbol>
+    <symbol id="gl-loop" viewBox="0 0 100 100"><g class="g" style="stroke:#9aa7bb">
+      <path d="M78 50A28 28 0 1 1 64 25.8"/><path d="M58 14L66 26L53 31"/></g></symbol>
+  </defs>
+  <rect width="1920" height="1080" fill="#0b0f17"/>
+  <rect width="1920" height="1080" fill="url(#grid)"/>
+  <g id="L-strip"></g>
+  <g id="L-cells"></g>
+  <g id="L-arcs"></g>
+  <g id="L-chips"></g>
+  <g id="L-b"></g>
+  <g id="L-rail"></g>
+  <g id="L-top"></g>
+</svg>
+</div>
+<script src="../lib/gsap.min.js"></script>
+<script src="00-rnn-build.js"></script>
+<script src="00-rnn-b.js"></script>
+<script src="00-rnn-tl.js"></script>
+<script src="00-rnn-tl2.js"></script>
+<script src="../lib/player-ctl.js" onerror="setTimeout(()=>location.reload(),600)"></script>
+</body>
+</html>
