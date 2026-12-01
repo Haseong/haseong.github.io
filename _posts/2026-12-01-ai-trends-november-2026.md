@@ -1,7 +1,7 @@
 ---
 layout: post
 title: "2026년 11월 AI 동향 리포트"
-date: 2026-12-01 08:00:00 +0900
+date: 2026-12-01 09:00:00 +0900
 author: 정하성
 categories: [Blog]
 tags: [ai-trends, anthropic, openai, google, nvidia, zai, moonshot, alibaba, riemann-hypothesis, lean, formal-verification, matrix-multiplication, ai-math, recursive-self-improvement, metr, weight-space-programming, claude-fable-5-2, gpt-6-2-astra, gemini-4-neon, gemini-4-carbon, glm-5-4, loop-transformer, kimi-k3-1-pro, qwen4-max, linux-kernel, nginx, ruby2shell, agent-security, supply-chain, open-weights, anthropic-ipo, s-1, jensen-huang, circular-financing]
