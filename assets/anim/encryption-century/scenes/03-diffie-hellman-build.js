@@ -12,7 +12,7 @@ H.key = keyIcon(LT, C.S, 675 - 176, 470 - 72, 1.6); gsap.set(H.key, { opacity:0 
 H.lock = lockIcon(a1, C.P, 260 - 64, 470 - 80, 1.6); gsap.set(H.lock, { opacity:0 });
 H.keyR = keyIcon(a1, C.S, 870, 470 - 45, 1); gsap.set(H.keyR, { opacity:0 });
 H.ne = tx(a1, 675, 495, '≠', C.fg, 90, { opacity:0 });
-H.pubL = tx(a1, 324, 640, 'PUB', C.P, 34, { opacity:0 }); H.prvL = tx(a1, 980, 640, 'PRIVATE', C.S, 34, { opacity:0 });
+H.pubL = tx(a1, 324, 640, 'PUB', C.P, 34, { opacity:0 }); H.prvL = tx(a1, 980, 640, 'PRIV', C.S, 34, { opacity:0 });
 H.copies = [[150, 250], [140, 680], [500, 700]].map(([x, y]) => { const g = lockIcon(a1, C.P, x, y, 0.9);
   gsap.set(g, { opacity:0 }); return g; });
 H.ring = el('circle', { cx:980, cy:470, r:150, fill:'none', stroke:C.S, 'stroke-width':4, 'stroke-dasharray':'12 10', opacity:0 }, a1);
