@@ -12,6 +12,8 @@ for (let k = 0; k < 15; k++) { const c = k % 5, r = (k / 5) | 0, g = el('g', { o
   gsap.set(g, { x:115 + 230 * c, y:290 + 140 * r }); g._c = c; g._r = r; D7.cand.push(g); }
 D7.tally = tx(a2, '15', 675, 800, C.fg, 64, { opacity:0 });
 D7.rij = tx(a2, 'Rijndael', 375, 340, C.dim, 24, { 'text-anchor':'start', opacity:0 });
+// 2026-12-05 제임스: 15·5·1 후보 서사 삭제 — 숫자·Rijndael 라벨 숨김(카드 연출만 남김)
+D7.tally.style.visibility = 'hidden'; D7.rij.style.visibility = 'hidden';
 
 // AES 상자 (DES 와 같은 좌표) + 4×4 상태 (열 우선)
 D7.aes = el('g', { opacity:0 }, a1);
