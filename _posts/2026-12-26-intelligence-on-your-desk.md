@@ -170,7 +170,7 @@ MoE의 전문가 가중치도 SSD에 두면 되지 않느냐고 물을 수 있�
 
 퍼지는 속도도 빠릅니다. 논문이 나온 지 한 해가 되지 않았는데 딥시크의 V4.1 Flash, 알리바바의 Qwen 3.8 Flash Next와 Qwen4 35B, 텐센트의 Hy4 Flash에 이미 들어갔습니다. 여러 회사가 연달아 채택했으니 엔그램이 오픈웨이트 모델의 기본 부품으로 자리 잡아 가고 있다고 봐도 좋을 것 같습니다.
 
-두 기술을 나란히 놓으면 서로의 빈 곳이 보입니다. 루프는 추론을 깊게 하지만 지식을 늘리지 못하고, 엔그램은 지식을 담을 자리를 비싼 메모리 바깥에 마련합니다. 하나의 모델에 둘을 합친 사례는 아직 확인하지 못했고, 합쳤을 때 장점이 그대로 더해질지도 해 봐야 아는 일입니다. 하지만 서로 부딪칠 이유가 딱히 보이지 않으니, 누군가는 이미 만들고 있지 않을까 합니다.
+두 기술을 나란히 놓으면 서로의 빈 곳이 보입니다. 루프는 추론을 깊게 하지만 지식을 늘리지 못하고, 엔그램은 지식을 담을 자리를 비싼 메모리 바깥에 마련합니다. 두 기술을 함께 쓴 모델도 이미 나와 있습니다. 엔그램이 들어간 Qwen3.8 Flash Next와 Qwen4 35B 같은 공개 모델에 개발자들이 루프를 얹은 것들입니다. 깊이 생각하는 힘과 넓은 지식을 한 모델에 담으려는 시도가 벌써 시작됐습니다.
 
 ## 내려가는 지능의 값
 
@@ -217,6 +217,8 @@ MoE의 전문가 가중치도 SSD에 두면 되지 않느냐고 물을 수 있�
 - [딥시크 Engram 논문 (arXiv 2601.07372)](https://arxiv.org/abs/2601.07372)
 - [Engram 표 가이드 (Atomic Chat)](https://atomic.chat/blog/guides/engram-tables)
 - [Qwen4 실측 (Sebastian Raschka)](https://sebastianraschka.com/blog/2026/good-morning-qwen4.html)
+- [Qwen3.8 Flash Next에 루프를 얹은 공개 모델 (Hugging Face)](https://huggingface.co/alesha-pro/Looped-Qwen3.8-Flash-Next)
+- [Qwen4 35B에 루프를 얹은 공개 모델 (Hugging Face)](https://huggingface.co/sliderforthewin/Looped-Qwen4-35B-A3B)
 - [오픈웨이트 코딩 모델 비교 (GPUwerk)](https://gpuwerk.com/blog/best-open-weight-coding-models/)
 - [엔비디아 B300 가격 정리 (Geodd)](https://geodd.io/blog/nvidia-b300-price)
 - [AI 연구 관련 안전장치 확대 발표 (Anthropic)](https://www.anthropic.com/news/expanding-safeguards-ai-research)
